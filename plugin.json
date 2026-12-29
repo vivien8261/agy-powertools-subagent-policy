@@ -1,0 +1,6 @@
+{
+  "name": "powertools-subagent-policy",
+  "displayName": "Powertools Subagent Policy",
+  "version": "1.0.0",
+  "description": "Enforce delegating subagent tasks exclusively to Powertools MCP external subagents while blocking native coding, research, and general subagents (exempting browser and image-generator)."
+}

@@ -1,0 +1,17 @@
+{
+  "powertools-subagent-policy/block-native-subagents": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "^(invoke_subagent|define_subagent)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 ./scripts/guard-native-subagent.py",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
